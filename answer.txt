@@ -1,0 +1,3 @@
+Câu lệnh để cài đặt : 
+- email : git config --global user.name "ThaoVu"
+- name  : git config --global user.email "vuthaotester1122@gmail.com"
